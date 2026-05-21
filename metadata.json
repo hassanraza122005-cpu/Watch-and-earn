@@ -1,0 +1,6 @@
+{
+  "name": "Ad Rewards and Wallet Withdrawals Manager",
+  "description": "Watch ads to simulate earnings, withdraw profits to Easypaisa and JazzCash, and track transaction history with interactive developer profit breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
